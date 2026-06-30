@@ -6,4 +6,6 @@ GLOBAL_INCLUDES += $(LOCAL_DIR)/include/
 
 MODULE_SRCS += $(LOCAL_DIR)/video_timing.c
 
+MODULES += lib/edid
+
 include make/module.mk
